@@ -1,0 +1,36 @@
+name: assignment_taskmanager_module_20
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to 
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_svg: ^2.2.1
+  email_validator: ^3.0.0
+  shared_preferences: ^2.5.3
+  logger: ^2.6.2
+  http: ^1.5.0
+  pin_code: ^1.0.2
+  pin_code_fields: ^8.0.1
+  image_picker: ^1.2.0
+  provider: ^6.1.5+1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+
+  
